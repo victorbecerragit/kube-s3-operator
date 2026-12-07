@@ -32,11 +32,11 @@ A Kubernetes operator for managing AWS S3 buckets using native Kubernetes resour
 This section is updated weekly from CI to highlight recent S3-compatible storage news and competitor tooling.
 
 <!-- S3_TRENDS_START -->
-Last updated: 2026-11-30 (UTC)
+Last updated: 2026-12-07 (UTC)
 
 - [What Are the Best S3-Compatible Object Storage Alternatives?](https://www.tigrisdata.com/docs/ai-agents/s3-compatible-alternatives/) — Compare the best S3-compatible object storage alternatives: Tigris, Cloudflare R2, Backblaze B2, Wasabi, MinIO, and AWS S3.
-- [Best S3-Compatible Object Storage Providers (2026 ...](https://lowcloud.io/en/blog/s3-compatible-object-storage) — Compare the best S3-compatible object storage solutions in 2026: MinIO, Cloudflare R2, Impossible Cloud, Hetzner, Backblaze B2, Wasabi ...
 - [Replicate to Amazon S3, MinIO, SeaweedFS, Dell ECS](https://molo17.com/solutions/replicate-to-amazon-s3/) — One Gluesync S3 agent is tested against Amazon S3 and every major S3-compatible store, from MinIO, SeaweedFS, Dell ECS and Ceph to Wasabi, Cloudflare R2 and ...
+- [Best S3-Compatible Object Storage Providers (2026 ...](https://lowcloud.io/en/blog/s3-compatible-object-storage) — Compare the best S3-compatible object storage solutions in 2026: MinIO, Cloudflare R2, Impossible Cloud, Hetzner, Backblaze B2, Wasabi ...
 - [Introducing S3-Compatible Storage Support for Iceberg ...](https://www.snowflake.com/en/blog/engineering/s3-compatible-storage-iceberg-horizon-catalog/) — Ceph, Wasabi, S3-compatible storage support is in private preview. If you have Iceberg data on MinIO, Ceph, Cloudflare R2, or a cluster. See ...
 - [Configure an S3 compatible object storage provider for ...](https://meta.discourse.org/t/configure-an-s3-compatible-object-storage-provider-for-uploads/148916?tl=en) — R2 is compatible with S3 object storage when using Cloudflare CDN. Cloudflare's free plan offers 10GB of storage
 <!-- S3_TRENDS_END -->
