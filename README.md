@@ -32,13 +32,13 @@ A Kubernetes operator for managing AWS S3 buckets using native Kubernetes resour
 This section is updated weekly from CI to highlight recent S3-compatible storage news and competitor tooling.
 
 <!-- S3_TRENDS_START -->
-Last updated: 2026-12-07 (UTC)
+Last updated: 2026-12-14 (UTC)
 
-- [What Are the Best S3-Compatible Object Storage Alternatives?](https://www.tigrisdata.com/docs/ai-agents/s3-compatible-alternatives/) — Compare the best S3-compatible object storage alternatives: Tigris, Cloudflare R2, Backblaze B2, Wasabi, MinIO, and AWS S3.
-- [Replicate to Amazon S3, MinIO, SeaweedFS, Dell ECS](https://molo17.com/solutions/replicate-to-amazon-s3/) — One Gluesync S3 agent is tested against Amazon S3 and every major S3-compatible store, from MinIO, SeaweedFS, Dell ECS and Ceph to Wasabi, Cloudflare R2 and ...
-- [Best S3-Compatible Object Storage Providers (2026 ...](https://lowcloud.io/en/blog/s3-compatible-object-storage) — Compare the best S3-compatible object storage solutions in 2026: MinIO, Cloudflare R2, Impossible Cloud, Hetzner, Backblaze B2, Wasabi ...
-- [Introducing S3-Compatible Storage Support for Iceberg ...](https://www.snowflake.com/en/blog/engineering/s3-compatible-storage-iceberg-horizon-catalog/) — Ceph, Wasabi, S3-compatible storage support is in private preview. If you have Iceberg data on MinIO, Ceph, Cloudflare R2, or a cluster. See ...
-- [Configure an S3 compatible object storage provider for ...](https://meta.discourse.org/t/configure-an-s3-compatible-object-storage-provider-for-uploads/148916?tl=en) — R2 is compatible with S3 object storage when using Cloudflare CDN. Cloudflare's free plan offers 10GB of storage
+- [Allow use of S3-compatible storage buckets (e.g. Minio, ...](https://github.com/knadh/listmonk/issues/139) — Allow use of S3-compatible storage buckets (e.g. Minio, Wasabi, etc.) This would allow third-party S3-compatible storage systems to work in ...
+- [MinIO S3 Compatible Official Docs and Alternatives](https://www.facebook.com/fb-answers/minio-s3-compatible-official-docs/) — MinIO Official Docs and Project Status. MinIO is designed as a self-hosted, S3-compatible object storage solution for Kubernetes and private cloud environments.
+- [Cloudflare R2 vs S3 vs MinIO for SaaS (2026) - Farasat Ali](https://www.farasat.me/blog/cloudflare-r2-vs-s3-vs-minio) — R2 charges none at any volume, S3 charges for every byte leaving after a small free allowance, Cloudflare R2 is cheaper than S3, R2 charges $0.015/GB-month to .
+- [S3 Compatibility Doesn't Guarantee S3-Level Security](https://www.infoq.com/news/2026/08/s3-clone-security/) — Wiz's review does not cover several other major S3-compatible implementations, including Backblaze B2, Wasabi, and Google Cloud Storage.
+- [Which S3-compatible storage do you prefer now that MinIO ...](https://world.optimizely.com/forum/developer-forum/Developer-to-developer/Thread-Container/2025/11/which-s3-compatible-storage-do-you-prefer-now-that-minio-has-gone-lock-in/) — We've been evaluating Garage, Cloudserver, SeaweedFS, Apache Ozone, S3Proxy, and others. Curious — what's your go-to MinIO alternative for on- ...
 <!-- S3_TRENDS_END -->
 
 ## Quick Start
